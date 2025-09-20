@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-dotenv
+langchain
+langchain-google-genai
+langchain-community
+google-generativeai
+atlassian-python-api
+notion-client
+chromadb
